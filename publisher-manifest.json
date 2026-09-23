@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "31cc47147489db6b42d5a98b",
+  "owner": "wkyaxrbu",
+  "repo": "page-d16f6aaa586e5acb343fbbf3",
+  "title": "Bridge",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d16f6aaa586e5acb343fbbf3",
+      "a": "Bridge",
+      "b": "2027最新官网",
+      "entity": "Bridge",
+      "brand": "Bridge",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "821b589214a863f4ab9a264de4355db0fa9d5bcd63da9dde91289bc5513d24d7",
+      "content": {
+        "primary_entity": "Bridge",
+        "keyword1": "Bridge",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，Bridge 围绕设备数量、流量额度与线路类型划分订阅层级，让个人、家庭与团队都能找到匹配的加速方案。基础版适合轻度浏览，旗舰版覆盖流媒体与游戏加速，团队版面向多设备高带宽场景。按年付可降低月均支出，订阅周期越长越划算。",
+          "AI_HERO_SUBTITLE": "为多设备场景设计的加速方案",
+          "AI_HERO_INTRO": "Bridge 是一款面向海外网络访问的加速服务，提供从基础到团队的多种订阅层级。你可以按设备数量与每月流量选择套餐，借助不同线路节点满足浏览、流媒体与游戏加速需求。",
+          "AI_VISUAL_TITLE": "Bridge 加速方案一览",
+          "AI_HIGHLIGHT_1": "套餐按设备数与流量分级",
+          "AI_HIGHLIGHT_2": "年付方案降低月均成本",
+          "AI_HIGHLIGHT_3": "客户端支持手动导入订阅",
+          "AI_FEATURES_TITLE": "选择 Bridge 的关键点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个角度评估，更容易找到适合的套餐。",
+          "AI_FEATURE_TITLE_1": "按设备选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数量匹配。",
+          "AI_FEATURE_TITLE_2": "按流量定层级",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量，高频观看或下载建议选旗舰版及以上。",
+          "AI_FEATURE_TITLE_3": "按周期省成本",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLIENTS_INTRO": "手机可用 Shadowrocket 或 Clash 类客户端，电脑可用 Clash Verge 或 Sing-box，路由器固件需按设备型号选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合少量设备轻度使用，旗舰版面向流媒体与游戏，团队版覆盖多设备高带宽需求。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_GUIDE_INTRO": "按选择服务、确认适配、导入订阅的顺序操作，可减少配置过程中的反复。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量，从基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统是否支持所选客户端，并核对同时在线设备数量限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中手动导入订阅信息，按客户端文档完成节点选择与连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_CLOSING_TITLE": "选对 Bridge 套餐",
+          "AI_CLOSING_TEXT": "先确定设备数量与月流量，再按年付方案下单，即可开始配置订阅。",
+          "AI_FAQ_ANSWER_1": "订阅链接支持在常用代理客户端中导入，导入后 Bridge 会根据账号套餐下发对应节点配置，无需手动逐条填写。",
+          "AI_FAQ_ANSWER_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。设备较多时建议直接选择旗舰版或团队版，避免频繁切换。",
+          "AI_FAQ_ANSWER_3": "可以。三个套餐均提供月付与年付价格，年付折算后月均更低，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "旗舰版使用 IPLC 专线节点，对延迟敏感的游戏、视频会议等场景做加速优化，普通线路节点也保留可用。",
+          "AI_FAQ_ANSWER_5": "在客户端文档中按平台选择对应导入方式，填入订阅地址并更新节点列表即可；更换设备时重新导入同一订阅即可继续使用。",
+          "AI_FAQ_QUESTION_1": "Bridge 的订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_2": "同一账号最多能在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付可以自由选择吗？",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_QUESTION_5": "更换设备后需要重新配置吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1g6t2b8ovi0o.com",
+    "host": "xn--yfrw1g6t2b8ovi0o.com"
+  },
+  "file_hashes": {
+    "index.html": "a159c7a30fc4f9db526dc3f39961be6042bfd025b4192aa14a2ac080b6fa8e4d",
+    "sitemap.xml": "e16fdf409f4a1991537d04d2f91cd57b2e0590d915832988bda14cf07c8afdf6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c6d090da1e55fc8912c5de5d98b91b8c1f37d3bac8d5b96e49ddf74506bfea27",
+    "robots.txt": "08ffcfbdfbab916d8030e825820c99b05d8dafe1ba3ecb9fdb632bd09759150c",
+    "e412ffe542b272f12a6e8e4f74a7f31b.txt": "1d337bd8290e2809b334222a3242e5b9c60daee851b0c2f97b216879314e2b43"
+  },
+  "revision": "0b0208143c51b11372b08f08cf87d7707c1926e2bf8979940ea66477d7d69f04"
+}
